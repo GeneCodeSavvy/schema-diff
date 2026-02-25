@@ -1,0 +1,575 @@
+{
+    "tables": [
+        {
+            "table_name": "Account"
+        },
+        {
+            "table_name": "Session"
+        },
+        {
+            "table_name": "User"
+        },
+        {
+            "table_name": "Verification"
+        },
+        {
+            "table_name": "_prisma_migrations"
+        }
+    ],
+    "columns": [
+        {
+            "table_name": "Account",
+            "column_name": "id",
+            "data_type": "text",
+            "is_nullable": "NO",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "Account",
+            "column_name": "userId",
+            "data_type": "text",
+            "is_nullable": "NO",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "Account",
+            "column_name": "type",
+            "data_type": "text",
+            "is_nullable": "YES",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "Account",
+            "column_name": "providerAccountId",
+            "data_type": "text",
+            "is_nullable": "YES",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "Account",
+            "column_name": "scope",
+            "data_type": "text",
+            "is_nullable": "YES",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "Account",
+            "column_name": "accountId",
+            "data_type": "text",
+            "is_nullable": "NO",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "Account",
+            "column_name": "providerId",
+            "data_type": "text",
+            "is_nullable": "YES",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "Account",
+            "column_name": "accessTokenExpiresAt",
+            "data_type": "timestamp without time zone",
+            "is_nullable": "YES",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "Account",
+            "column_name": "accessToken",
+            "data_type": "text",
+            "is_nullable": "YES",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "Account",
+            "column_name": "idToken",
+            "data_type": "text",
+            "is_nullable": "YES",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "Account",
+            "column_name": "refreshToken",
+            "data_type": "text",
+            "is_nullable": "YES",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "Account",
+            "column_name": "sessionState",
+            "data_type": "text",
+            "is_nullable": "YES",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "Account",
+            "column_name": "tokenType",
+            "data_type": "text",
+            "is_nullable": "YES",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "Account",
+            "column_name": "createdAt",
+            "data_type": "timestamp without time zone",
+            "is_nullable": "NO",
+            "column_default": "CURRENT_TIMESTAMP",
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "Account",
+            "column_name": "updatedAt",
+            "data_type": "timestamp without time zone",
+            "is_nullable": "NO",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "Session",
+            "column_name": "id",
+            "data_type": "text",
+            "is_nullable": "NO",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "Session",
+            "column_name": "userId",
+            "data_type": "text",
+            "is_nullable": "NO",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "Session",
+            "column_name": "isActive",
+            "data_type": "boolean",
+            "is_nullable": "NO",
+            "column_default": "true",
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "Session",
+            "column_name": "ipAddress",
+            "data_type": "text",
+            "is_nullable": "YES",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "Session",
+            "column_name": "userAgent",
+            "data_type": "text",
+            "is_nullable": "YES",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "Session",
+            "column_name": "expiresAt",
+            "data_type": "timestamp without time zone",
+            "is_nullable": "NO",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "Session",
+            "column_name": "token",
+            "data_type": "text",
+            "is_nullable": "NO",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "Session",
+            "column_name": "createdAt",
+            "data_type": "timestamp without time zone",
+            "is_nullable": "NO",
+            "column_default": "CURRENT_TIMESTAMP",
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "Session",
+            "column_name": "updatedAt",
+            "data_type": "timestamp without time zone",
+            "is_nullable": "NO",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "User",
+            "column_name": "id",
+            "data_type": "text",
+            "is_nullable": "NO",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "User",
+            "column_name": "email",
+            "data_type": "text",
+            "is_nullable": "NO",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "User",
+            "column_name": "name",
+            "data_type": "text",
+            "is_nullable": "YES",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "User",
+            "column_name": "image",
+            "data_type": "text",
+            "is_nullable": "YES",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "User",
+            "column_name": "emailVerified",
+            "data_type": "boolean",
+            "is_nullable": "NO",
+            "column_default": "false",
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "User",
+            "column_name": "username",
+            "data_type": "text",
+            "is_nullable": "YES",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "User",
+            "column_name": "credits",
+            "data_type": "integer",
+            "is_nullable": "NO",
+            "column_default": "0",
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "User",
+            "column_name": "createdAt",
+            "data_type": "timestamp without time zone",
+            "is_nullable": "NO",
+            "column_default": "CURRENT_TIMESTAMP",
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "User",
+            "column_name": "updatedAt",
+            "data_type": "timestamp without time zone",
+            "is_nullable": "NO",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "User",
+            "column_name": "stripeCustomerId",
+            "data_type": "text",
+            "is_nullable": "YES",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "Verification",
+            "column_name": "id",
+            "data_type": "text",
+            "is_nullable": "NO",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "Verification",
+            "column_name": "identifier",
+            "data_type": "text",
+            "is_nullable": "NO",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "Verification",
+            "column_name": "token",
+            "data_type": "text",
+            "is_nullable": "YES",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "Verification",
+            "column_name": "value",
+            "data_type": "text",
+            "is_nullable": "NO",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "Verification",
+            "column_name": "createdAt",
+            "data_type": "timestamp without time zone",
+            "is_nullable": "NO",
+            "column_default": "CURRENT_TIMESTAMP",
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "Verification",
+            "column_name": "expiresAt",
+            "data_type": "timestamp without time zone",
+            "is_nullable": "NO",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "Verification",
+            "column_name": "updatedAt",
+            "data_type": "timestamp without time zone",
+            "is_nullable": "NO",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "_prisma_migrations",
+            "column_name": "id",
+            "data_type": "character varying",
+            "is_nullable": "NO",
+            "column_default": null,
+            "character_maximum_length": 36
+        },
+        {
+            "table_name": "_prisma_migrations",
+            "column_name": "checksum",
+            "data_type": "character varying",
+            "is_nullable": "NO",
+            "column_default": null,
+            "character_maximum_length": 64
+        },
+        {
+            "table_name": "_prisma_migrations",
+            "column_name": "finished_at",
+            "data_type": "timestamp with time zone",
+            "is_nullable": "YES",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "_prisma_migrations",
+            "column_name": "migration_name",
+            "data_type": "character varying",
+            "is_nullable": "NO",
+            "column_default": null,
+            "character_maximum_length": 255
+        },
+        {
+            "table_name": "_prisma_migrations",
+            "column_name": "logs",
+            "data_type": "text",
+            "is_nullable": "YES",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "_prisma_migrations",
+            "column_name": "rolled_back_at",
+            "data_type": "timestamp with time zone",
+            "is_nullable": "YES",
+            "column_default": null,
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "_prisma_migrations",
+            "column_name": "started_at",
+            "data_type": "timestamp with time zone",
+            "is_nullable": "NO",
+            "column_default": "now()",
+            "character_maximum_length": null
+        },
+        {
+            "table_name": "_prisma_migrations",
+            "column_name": "applied_steps_count",
+            "data_type": "integer",
+            "is_nullable": "NO",
+            "column_default": "0",
+            "character_maximum_length": null
+        }
+    ],
+    "foreignKeys": [
+        {
+            "referencing_table": "Account",
+            "referencing_column": "userId",
+            "referenced_table": "User",
+            "referenced_column": "id",
+            "update_rule": "CASCADE",
+            "delete_rule": "CASCADE"
+        },
+        {
+            "referencing_table": "Session",
+            "referencing_column": "userId",
+            "referenced_table": "User",
+            "referenced_column": "id",
+            "update_rule": "CASCADE",
+            "delete_rule": "CASCADE"
+        }
+    ],
+    "indexes": [
+        {
+            "table_name": "Account",
+            "index_name": "Account_accountId_key",
+            "is_unique": true,
+            "is_primary": false,
+            "columns": "{accountId}"
+        },
+        {
+            "table_name": "Account",
+            "index_name": "Account_pkey",
+            "is_unique": true,
+            "is_primary": true,
+            "columns": "{id}"
+        },
+        {
+            "table_name": "Account",
+            "index_name": "Account_providerId_providerAccountId_key",
+            "is_unique": true,
+            "is_primary": false,
+            "columns": "{providerId,providerAccountId}"
+        },
+        {
+            "table_name": "Account",
+            "index_name": "Account_userId_idx",
+            "is_unique": false,
+            "is_primary": false,
+            "columns": "{userId}"
+        },
+        {
+            "table_name": "Session",
+            "index_name": "Session_expiresAt_idx",
+            "is_unique": false,
+            "is_primary": false,
+            "columns": "{expiresAt}"
+        },
+        {
+            "table_name": "Session",
+            "index_name": "Session_pkey",
+            "is_unique": true,
+            "is_primary": true,
+            "columns": "{id}"
+        },
+        {
+            "table_name": "Session",
+            "index_name": "Session_token_isActive_idx",
+            "is_unique": false,
+            "is_primary": false,
+            "columns": "{token,isActive}"
+        },
+        {
+            "table_name": "Session",
+            "index_name": "Session_token_key",
+            "is_unique": true,
+            "is_primary": false,
+            "columns": "{token}"
+        },
+        {
+            "table_name": "Session",
+            "index_name": "Session_userId_idx",
+            "is_unique": false,
+            "is_primary": false,
+            "columns": "{userId}"
+        },
+        {
+            "table_name": "User",
+            "index_name": "User_email_idx",
+            "is_unique": false,
+            "is_primary": false,
+            "columns": "{email}"
+        },
+        {
+            "table_name": "User",
+            "index_name": "User_email_key",
+            "is_unique": true,
+            "is_primary": false,
+            "columns": "{email}"
+        },
+        {
+            "table_name": "User",
+            "index_name": "User_pkey",
+            "is_unique": true,
+            "is_primary": true,
+            "columns": "{id}"
+        },
+        {
+            "table_name": "User",
+            "index_name": "User_stripeCustomerId_idx",
+            "is_unique": false,
+            "is_primary": false,
+            "columns": "{stripeCustomerId}"
+        },
+        {
+            "table_name": "User",
+            "index_name": "User_stripeCustomerId_key",
+            "is_unique": true,
+            "is_primary": false,
+            "columns": "{stripeCustomerId}"
+        },
+        {
+            "table_name": "User",
+            "index_name": "User_username_idx",
+            "is_unique": false,
+            "is_primary": false,
+            "columns": "{username}"
+        },
+        {
+            "table_name": "User",
+            "index_name": "User_username_key",
+            "is_unique": true,
+            "is_primary": false,
+            "columns": "{username}"
+        },
+        {
+            "table_name": "Verification",
+            "index_name": "Verification_expiresAt_idx",
+            "is_unique": false,
+            "is_primary": false,
+            "columns": "{expiresAt}"
+        },
+        {
+            "table_name": "Verification",
+            "index_name": "Verification_identifier_token_key",
+            "is_unique": true,
+            "is_primary": false,
+            "columns": "{identifier,token}"
+        },
+        {
+            "table_name": "Verification",
+            "index_name": "Verification_pkey",
+            "is_unique": true,
+            "is_primary": true,
+            "columns": "{id}"
+        },
+        {
+            "table_name": "_prisma_migrations",
+            "index_name": "_prisma_migrations_pkey",
+            "is_unique": true,
+            "is_primary": true,
+            "columns": "{id}"
+        }
+    ],
+    "enums": []
+}
+

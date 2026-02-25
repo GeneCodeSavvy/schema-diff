@@ -1,0 +1,16 @@
+{
+  "name": "db-schema-diff",
+  "version": "1.0.0",
+  "description": "Compare schemas of two PostgreSQL databases",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "db-diff": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "pg": "^8.11.3"
+  }
+}
